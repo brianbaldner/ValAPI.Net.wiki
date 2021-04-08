@@ -1,2 +1,2 @@
 Welcome to the ValAPI.Net docs!
-Choose the class on the right to go to the documentation.
+For more detail, check out the docsv2 on RumbleMike’s [Valorant Client API Docs](https://github.com/RumbleMike/ValorantClientAPI).
