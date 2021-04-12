@@ -1,0 +1,1 @@
+You can get the presence of the logged in Valorant account by using `UserPresence.GetUserPresence()`. No auth is needed because the data is taken through the client, not the API.
